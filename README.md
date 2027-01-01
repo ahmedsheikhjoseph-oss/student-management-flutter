@@ -11,9 +11,5 @@
 ## خطوات التشغيل
 1. فك الضغط وضع الملفات داخل مشروع Flutter الخاص بك (أو نفّذ `flutter create .` داخل المجلد).
 2. نفّذ الأمر `flutter pub get` لتحميل الحزم.
-3. اربط المشروع بـ Firebase باستخدام:
-   ```bash
-   firebase login
-   dart pub global activate flutterfire_cli
-   flutterfire configure
-   ```
+3. شغل التطبيق بتنفيذ الامر `flutter run`
+
